@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="JsrGZ3WtWjdYe" xmlns="http://www.imsglobal.org/xsd/imscp_v1p1" xmlns:imsss="http://www.imsglobal.org/xsd/imsss" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_v1p3" xmlns:adlseq="http://www.adlnet.org/xsd/adlseq_v1p3" xmlns:adlnav="http://www.adlnet.org/xsd/adlnav_v1p3" xmlns:lom="http://ltsc.ieee.org/xsd/LOM" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imscp_v1p1 imscp_v1p1.xsd http://www.imsglobal.org/xsd/imsss imsss_v1p0.xsd http://www.adlnet.org/xsd/adlcp_v1p3 adlcp_v1p3.xsd http://www.adlnet.org/xsd/adlseq_v1p3 adlseq_v1p3.xsd http://www.adlnet.org/xsd/adlnav_v1p3 adlnav_v1p3.xsd http://ltsc.ieee.org/xsd/LOM lom.xsd">
+<metadata>
+<schema>ADL SCORM</schema>
+<schemaversion>CAM 1.3</schemaversion>
+<lom:lom>
+<lom:general>
+<lom:title>
+<lom:string>Presentation1</lom:string>
+</lom:title>
+</lom:general>
+<lom:educational>
+<lom:typicalLearningTime>
+<lom:duration>PT1H0M0S</lom:duration>
+</lom:typicalLearningTime>
+</lom:educational>
+<lom:metaMetadata>
+<lom:metadataSchema>LOMv1.0</lom:metadataSchema>
+<lom:metadataSchema>SCORM_CAM_v1.3</lom:metadataSchema>
+</lom:metaMetadata>
+</lom:lom>
+</metadata>
+<organizations default="presentation1_organization">
+<organization identifier="presentation1_organization">
+<title>Presentation1</title>
+<item identifier="E17A54EA-4DB3-4DBA-81F6-5E3340DFA7AC" identifierref="resource">
+<title>Presentation1</title>
+<imsss:sequencing>
+<imsss:deliveryControls completionSetByContent="true" objectiveSetByContent="true"/>
+</imsss:sequencing>
+</item>
+<imsss:sequencing>
+<imsss:controlMode flow="true"/>
+</imsss:sequencing>
+</organization>
+</organizations>
+<resources>
+<resource identifier="resource" type="webcontent" adlcp:scormType="sco" href="res/index.html">
+<file href="res/index.html"/>
+<file href="res/lms.js"/>
+<file href="res/data/thmb1.png"/>
+<file href="res/data/intr1.js"/>
+<file href="res/data/intr1/fonts/fnt0.woff"/>
+<file href="res/data/intr1/fonts/fnt1.woff"/>
+<file href="res/data/intr1/fonts/fnt2.woff"/>
+<file href="res/data/intr1/fonts/fnt3.woff"/>
+<file href="res/data/intr1/images/img-171dd95ee51a750deaff81be4474e2c25fe0045a.png"/>
+<file href="res/data/intr1/images/img-1a1b0f7ad2ce4a8f5afbb2911988c95f7fb86e94.png"/>
+<file href="res/data/intr1/images/img-258b46fd9b393e2d225e4648e204d8fd6e0a2218.jpg"/>
+<file href="res/data/intr1/images/img-3987d845a6d5e0595b69e4942205daef2d082317.png"/>
+<file href="res/data/intr1/images/img-47ad3e15f2f99275d67322abe3c68e1475da01a1.png"/>
+<file href="res/data/intr1/images/img-489cd0029354590288cc8ddc55cfa2ef01448839.png"/>
+<file href="res/data/intr1/images/img-4a351a25c8d8bb0fe07f83e032953414ad56d4ee.png"/>
+<file href="res/data/intr1/images/img-4eca6ce35e21b529b2f483ba2ef961f5bc961a54.jpg"/>
+<file href="res/data/intr1/images/img-506c90ef9c16c7bc91317300a7ff75f931337319.jpg"/>
+<file href="res/data/intr1/images/img-519dfc160b03129e59205fbb707773eb755ae473.jpg"/>
+<file href="res/data/intr1/images/img-5baf099804dad14c6546f873040cad177e2fed2f.png"/>
+<file href="res/data/intr1/images/img-6327fa43407083da09323da1c2b0f5b2d5df7419.png"/>
+<file href="res/data/intr1/images/img-648149272a77366c53dd3f364b5012267f159b8c.png"/>
+<file href="res/data/intr1/images/img-722f20694dc3731559dbbabe36a9686b1db2ff35.jpg"/>
+<file href="res/data/intr1/images/img-7defb8ea20203a5fa6f6ba629531cb7cc3afd4c8.png"/>
+<file href="res/data/intr1/images/img-8ceb38c143d721b0484ac1c2153bde409118f8dc.png"/>
+<file href="res/data/intr1/images/img-96cea176f3cf537f8f3e0291f51cab1c2b58eadd.jpg"/>
+<file href="res/data/intr1/images/img-a0e71a48afb7efd3cc958fbfdc8fb27b03f3cf8b.jpg"/>
+<file href="res/data/intr1/images/img-ace088f5a662b100c51e470ae2c6aafc3782c90e.png"/>
+<file href="res/data/intr1/images/img-af206f227cd31a1a3968a67391f6c7ce5d827a36.png"/>
+<file href="res/data/intr1/images/img-af8f62419cd7d4fff11c78578bd04b604a180970.jpg"/>
+<file href="res/data/intr1/images/img-af907b12a9279d749c4185f0157513e03ae970a8.png"/>
+<file href="res/data/intr1/images/img-b364e2072e31f3e75d6c83537e32d382a846a33d.jpg"/>
+<file href="res/data/intr1/images/img-b5d93e958f7977347e7586ec874d1d96de346a8a.png"/>
+<file href="res/data/intr1/images/img-b6728cd7cc3eab44d56c478eb6d6f83bdac3724f.jpg"/>
+<file href="res/data/intr1/images/img-b7a01320333a34f608c80897c51d19150af48cdc.png"/>
+<file href="res/data/intr1/images/img-c6923a0c13cd3be2a11eeb76e65dae346717a343.jpg"/>
+<file href="res/data/intr1/images/img-c6a77a32c22f95bd070bb4628d19ee8e6c15400d.jpg"/>
+<file href="res/data/intr1/images/img-c8ae62ff60fef3002f6719407669603db7c0d0be.jpg"/>
+<file href="res/data/intr1/images/img-e46cc8c815dd1aeb736f774e50b65cc43158357a.jpg"/>
+<file href="res/data/intr1/images/img-e4fe60edadb8a91154aa24f967cf69801a26c4e9.png"/>
+<file href="res/data/intr1/images/img-e8a754aefd7ae464a0b3db6a78c95c88e9eabf7d.png"/>
+<file href="res/data/intr1/images/img-eab91831b76f4ce152187f8ef7081bb13635576f.png"/>
+<file href="res/data/intr1/images/img-ed00e969c7b1a814dc29ef3bd1269fc5f6379542.png"/>
+<file href="res/data/intr1/images/img-ee9b8905f1caa17427b8442b3c39a16e579eb1d0.jpg"/>
+<file href="res/data/intr1/images/img-fe1e71a1a49759d40963ad70a16cdce1c0279cea.png"/>
+<file href="res/data/intr1/images/interaction_bg_0.png"/>
+<file href="res/data/intr1/videos/video-258b46fd9b393e2d225e4648e204d8fd6e0a2218.mp4"/>
+<file href="res/data/intr1/videos/video-3987d845a6d5e0595b69e4942205daef2d082317.mp4"/>
+<file href="res/data/intr1/videos/video-4eca6ce35e21b529b2f483ba2ef961f5bc961a54.mp4"/>
+<file href="res/data/intr1/videos/video-519dfc160b03129e59205fbb707773eb755ae473.mp4"/>
+<file href="res/data/intr1/videos/video-96cea176f3cf537f8f3e0291f51cab1c2b58eadd.mp4"/>
+<file href="res/data/intr1/videos/video-af8f62419cd7d4fff11c78578bd04b604a180970.mp4"/>
+<file href="res/data/intr1/videos/video-c6923a0c13cd3be2a11eeb76e65dae346717a343.mp4"/>
+<file href="res/data/intplayer1.js"/>
+<file href="res/index.html"/>
+<file href="res/data/player.js"/>
+<file href="res/data/eraser.cur"/>
+<file href="res/data/highlighter.cur"/>
+<file href="res/data/marker.cur"/>
+<file href="res/data/lock.cur"/>
+<file href="res/data/browsersupport.js"/>
+<file href="res/data/apple-touch-icon.png"/>
+<file href="res/data/favicon.ico"/>
+<file href="res/data/fnt0.woff"/>
+<file href="res/data/fnt1.woff"/>
+<file href="res/data/fnt2.woff"/>
+<file href="res/data/fnt3.woff"/>
+<file href="res/data/fnt4.woff"/>
+<file href="res/data/fnt5.woff"/>
+<file href="res/data/fnt6.woff"/>
+<file href="res/data/fnt7.woff"/>
+<file href="res/data/html5-unsupported.html"/>
+<file href="res/data/html5.png"/>
+<file href="res/data/img0.png"/>
+<file href="res/data/img1.png"/>
+<file href="res/data/img2.png"/>
+<file href="res/data/img3.png"/>
+<file href="res/data/ismplayer/preview.png"/>
+<file href="res/data/ismplayer/play.svg"/>
+<file href="res/data/ismplayer/style.css"/>
+<file href="res/data/ismplayer/style_mini.css"/>
+<file href="res/ismplayer.html"/>
+<file href="res/data/ismplayer/app_store2x.png"/>
+<file href="res/metainfo.xml"/>
+</resource>
+</resources>
+</manifest>

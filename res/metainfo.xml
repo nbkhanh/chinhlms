@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<presentation guid="6575B2C2-5894-47E1-B8A4-770B9138F9AA" version="0" availableOffline="1">
+	<info>
+		<title>Presentation1</title>
+		<description/>
+	</info>
+	<files index="id31" thumbnail="id105" totalSize="182643668">
+		<file id="id28">lms.js</file>
+		<file id="id29">data/goodbye.html</file>
+		<file id="id31">index.html</file>
+		<file id="id32">data/thmb1.png</file>
+		<file id="id33">data/intr1.js</file>
+		<file id="id34">data/intr1/fonts/fnt0.woff</file>
+		<file id="id35">data/intr1/fonts/fnt1.woff</file>
+		<file id="id36">data/intr1/fonts/fnt2.woff</file>
+		<file id="id37">data/intr1/fonts/fnt3.woff</file>
+		<file id="id38">data/intr1/images/img-171dd95ee51a750deaff81be4474e2c25fe0045a.png</file>
+		<file id="id39">data/intr1/images/img-1a1b0f7ad2ce4a8f5afbb2911988c95f7fb86e94.png</file>
+		<file id="id40">data/intr1/images/img-258b46fd9b393e2d225e4648e204d8fd6e0a2218.jpg</file>
+		<file id="id41">data/intr1/images/img-3987d845a6d5e0595b69e4942205daef2d082317.png</file>
+		<file id="id42">data/intr1/images/img-47ad3e15f2f99275d67322abe3c68e1475da01a1.png</file>
+		<file id="id43">data/intr1/images/img-489cd0029354590288cc8ddc55cfa2ef01448839.png</file>
+		<file id="id44">data/intr1/images/img-4a351a25c8d8bb0fe07f83e032953414ad56d4ee.png</file>
+		<file id="id45">data/intr1/images/img-4eca6ce35e21b529b2f483ba2ef961f5bc961a54.jpg</file>
+		<file id="id46">data/intr1/images/img-506c90ef9c16c7bc91317300a7ff75f931337319.jpg</file>
+		<file id="id47">data/intr1/images/img-519dfc160b03129e59205fbb707773eb755ae473.jpg</file>
+		<file id="id48">data/intr1/images/img-5baf099804dad14c6546f873040cad177e2fed2f.png</file>
+		<file id="id49">data/intr1/images/img-6327fa43407083da09323da1c2b0f5b2d5df7419.png</file>
+		<file id="id50">data/intr1/images/img-648149272a77366c53dd3f364b5012267f159b8c.png</file>
+		<file id="id51">data/intr1/images/img-722f20694dc3731559dbbabe36a9686b1db2ff35.jpg</file>
+		<file id="id52">data/intr1/images/img-7defb8ea20203a5fa6f6ba629531cb7cc3afd4c8.png</file>
+		<file id="id53">data/intr1/images/img-8ceb38c143d721b0484ac1c2153bde409118f8dc.png</file>
+		<file id="id54">data/intr1/images/img-96cea176f3cf537f8f3e0291f51cab1c2b58eadd.jpg</file>
+		<file id="id55">data/intr1/images/img-a0e71a48afb7efd3cc958fbfdc8fb27b03f3cf8b.jpg</file>
+		<file id="id56">data/intr1/images/img-ace088f5a662b100c51e470ae2c6aafc3782c90e.png</file>
+		<file id="id57">data/intr1/images/img-af206f227cd31a1a3968a67391f6c7ce5d827a36.png</file>
+		<file id="id58">data/intr1/images/img-af8f62419cd7d4fff11c78578bd04b604a180970.jpg</file>
+		<file id="id59">data/intr1/images/img-af907b12a9279d749c4185f0157513e03ae970a8.png</file>
+		<file id="id60">data/intr1/images/img-b364e2072e31f3e75d6c83537e32d382a846a33d.jpg</file>
+		<file id="id61">data/intr1/images/img-b5d93e958f7977347e7586ec874d1d96de346a8a.png</file>
+		<file id="id62">data/intr1/images/img-b6728cd7cc3eab44d56c478eb6d6f83bdac3724f.jpg</file>
+		<file id="id63">data/intr1/images/img-b7a01320333a34f608c80897c51d19150af48cdc.png</file>
+		<file id="id64">data/intr1/images/img-c6923a0c13cd3be2a11eeb76e65dae346717a343.jpg</file>
+		<file id="id65">data/intr1/images/img-c6a77a32c22f95bd070bb4628d19ee8e6c15400d.jpg</file>
+		<file id="id66">data/intr1/images/img-c8ae62ff60fef3002f6719407669603db7c0d0be.jpg</file>
+		<file id="id67">data/intr1/images/img-e46cc8c815dd1aeb736f774e50b65cc43158357a.jpg</file>
+		<file id="id68">data/intr1/images/img-e4fe60edadb8a91154aa24f967cf69801a26c4e9.png</file>
+		<file id="id69">data/intr1/images/img-e8a754aefd7ae464a0b3db6a78c95c88e9eabf7d.png</file>
+		<file id="id70">data/intr1/images/img-eab91831b76f4ce152187f8ef7081bb13635576f.png</file>
+		<file id="id71">data/intr1/images/img-ed00e969c7b1a814dc29ef3bd1269fc5f6379542.png</file>
+		<file id="id72">data/intr1/images/img-ee9b8905f1caa17427b8442b3c39a16e579eb1d0.jpg</file>
+		<file id="id73">data/intr1/images/img-fe1e71a1a49759d40963ad70a16cdce1c0279cea.png</file>
+		<file id="id74">data/intr1/images/interaction_bg_0.png</file>
+		<file id="id75">data/intr1/videos/video-258b46fd9b393e2d225e4648e204d8fd6e0a2218.mp4</file>
+		<file id="id76">data/intr1/videos/video-3987d845a6d5e0595b69e4942205daef2d082317.mp4</file>
+		<file id="id77">data/intr1/videos/video-4eca6ce35e21b529b2f483ba2ef961f5bc961a54.mp4</file>
+		<file id="id78">data/intr1/videos/video-519dfc160b03129e59205fbb707773eb755ae473.mp4</file>
+		<file id="id79">data/intr1/videos/video-96cea176f3cf537f8f3e0291f51cab1c2b58eadd.mp4</file>
+		<file id="id80">data/intr1/videos/video-af8f62419cd7d4fff11c78578bd04b604a180970.mp4</file>
+		<file id="id81">data/intr1/videos/video-c6923a0c13cd3be2a11eeb76e65dae346717a343.mp4</file>
+		<file id="id82">data/intplayer1.js</file>
+		<file id="id83">data/player.js</file>
+		<file id="id88">data/browsersupport.js</file>
+		<file id="id89">data/apple-touch-icon.png</file>
+		<file id="id90">data/favicon.ico</file>
+		<file id="id91">data/fnt0.woff</file>
+		<file id="id92">data/fnt1.woff</file>
+		<file id="id93">data/fnt2.woff</file>
+		<file id="id94">data/fnt3.woff</file>
+		<file id="id95">data/fnt4.woff</file>
+		<file id="id96">data/fnt5.woff</file>
+		<file id="id97">data/fnt6.woff</file>
+		<file id="id98">data/fnt7.woff</file>
+		<file id="id99">data/html5-unsupported.html</file>
+		<file id="id100">data/html5.png</file>
+		<file id="id101">data/img0.png</file>
+		<file id="id102">data/img1.png</file>
+		<file id="id103">data/img2.png</file>
+		<file id="id104">data/img3.png</file>
+		<file id="id105">data/ismplayer/preview.png</file>
+		<file id="id106">data/ismplayer/play.svg</file>
+		<file id="id107">data/ismplayer/style.css</file>
+		<file id="id108">data/ismplayer/style_mini.css</file>
+		<file id="id109">ismplayer.html</file>
+		<file id="id110">data/ismplayer/app_store2x.png</file>
+		<file id="id111">metainfo.xml</file>
+	</files>
+</presentation>
