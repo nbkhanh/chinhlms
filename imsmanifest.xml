@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest identifier="JsrGZ3WtWjdYe" xmlns="http://www.imsglobal.org/xsd/imscp_v1p1" xmlns:imsss="http://www.imsglobal.org/xsd/imsss" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_v1p3" xmlns:adlseq="http://www.adlnet.org/xsd/adlseq_v1p3" xmlns:adlnav="http://www.adlnet.org/xsd/adlnav_v1p3" xmlns:lom="http://ltsc.ieee.org/xsd/LOM" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imscp_v1p1 imscp_v1p1.xsd http://www.imsglobal.org/xsd/imsss imsss_v1p0.xsd http://www.adlnet.org/xsd/adlcp_v1p3 adlcp_v1p3.xsd http://www.adlnet.org/xsd/adlseq_v1p3 adlseq_v1p3.xsd http://www.adlnet.org/xsd/adlnav_v1p3 adlnav_v1p3.xsd http://ltsc.ieee.org/xsd/LOM lom.xsd">
+<manifest identifier="od7jdpHnYLjgi" xmlns="http://www.imsglobal.org/xsd/imscp_v1p1" xmlns:imsss="http://www.imsglobal.org/xsd/imsss" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_v1p3" xmlns:adlseq="http://www.adlnet.org/xsd/adlseq_v1p3" xmlns:adlnav="http://www.adlnet.org/xsd/adlnav_v1p3" xmlns:lom="http://ltsc.ieee.org/xsd/LOM" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imscp_v1p1 imscp_v1p1.xsd http://www.imsglobal.org/xsd/imsss imsss_v1p0.xsd http://www.adlnet.org/xsd/adlcp_v1p3 adlcp_v1p3.xsd http://www.adlnet.org/xsd/adlseq_v1p3 adlseq_v1p3.xsd http://www.adlnet.org/xsd/adlnav_v1p3 adlnav_v1p3.xsd http://ltsc.ieee.org/xsd/LOM lom.xsd">
 <metadata>
 <schema>ADL SCORM</schema>
 <schemaversion>CAM 1.3</schemaversion>
@@ -58,8 +58,10 @@
 <file href="res/data/intr1/images/img-6327fa43407083da09323da1c2b0f5b2d5df7419.png"/>
 <file href="res/data/intr1/images/img-648149272a77366c53dd3f364b5012267f159b8c.png"/>
 <file href="res/data/intr1/images/img-722f20694dc3731559dbbabe36a9686b1db2ff35.jpg"/>
+<file href="res/data/intr1/images/img-76f5f2c047f61828474437f9eda67038e4aab094.png"/>
 <file href="res/data/intr1/images/img-7defb8ea20203a5fa6f6ba629531cb7cc3afd4c8.png"/>
 <file href="res/data/intr1/images/img-8ceb38c143d721b0484ac1c2153bde409118f8dc.png"/>
+<file href="res/data/intr1/images/img-95af1075359c36365cf6814cbb681d5eeaab785c.png"/>
 <file href="res/data/intr1/images/img-96cea176f3cf537f8f3e0291f51cab1c2b58eadd.jpg"/>
 <file href="res/data/intr1/images/img-a0e71a48afb7efd3cc958fbfdc8fb27b03f3cf8b.jpg"/>
 <file href="res/data/intr1/images/img-ace088f5a662b100c51e470ae2c6aafc3782c90e.png"/>
@@ -70,6 +72,7 @@
 <file href="res/data/intr1/images/img-b5d93e958f7977347e7586ec874d1d96de346a8a.png"/>
 <file href="res/data/intr1/images/img-b6728cd7cc3eab44d56c478eb6d6f83bdac3724f.jpg"/>
 <file href="res/data/intr1/images/img-b7a01320333a34f608c80897c51d19150af48cdc.png"/>
+<file href="res/data/intr1/images/img-bb4c211db4f21a530fa11e78c84d4f6ee3b9908c.jpg"/>
 <file href="res/data/intr1/images/img-c6923a0c13cd3be2a11eeb76e65dae346717a343.jpg"/>
 <file href="res/data/intr1/images/img-c6a77a32c22f95bd070bb4628d19ee8e6c15400d.jpg"/>
 <file href="res/data/intr1/images/img-c8ae62ff60fef3002f6719407669603db7c0d0be.jpg"/>
@@ -85,6 +88,7 @@
 <file href="res/data/intr1/videos/video-3987d845a6d5e0595b69e4942205daef2d082317.mp4"/>
 <file href="res/data/intr1/videos/video-4eca6ce35e21b529b2f483ba2ef961f5bc961a54.mp4"/>
 <file href="res/data/intr1/videos/video-519dfc160b03129e59205fbb707773eb755ae473.mp4"/>
+<file href="res/data/intr1/videos/video-5dab9f01b98e96c89ffaf07ef50bde0404768ed3.mp4"/>
 <file href="res/data/intr1/videos/video-96cea176f3cf537f8f3e0291f51cab1c2b58eadd.mp4"/>
 <file href="res/data/intr1/videos/video-af8f62419cd7d4fff11c78578bd04b604a180970.mp4"/>
 <file href="res/data/intr1/videos/video-c6923a0c13cd3be2a11eeb76e65dae346717a343.mp4"/>
